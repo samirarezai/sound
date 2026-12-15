@@ -1,0 +1,12 @@
+Sound Lab includes the existing project's bundled dependencies:
+
+MediaPipe Tasks Audio 1.2.3 (audio_bundle.mjs and WebAssembly runtime)
+https://github.com/google-ai-edge/mediapipe
+Copyright the MediaPipe authors. Apache License 2.0; see vendor/LICENSE.
+
+YAMNet TensorFlow Lite model (vendor/yamnet.tflite)
+https://github.com/tensorflow/models/tree/master/research/audioset/yamnet
+Copyright the TensorFlow authors. Apache License 2.0; see vendor/LICENSE.
+
+The included hello.wav is the synthetic speech demo supplied by the original
+project. It is used as a demonstration input, not an accuracy benchmark.
